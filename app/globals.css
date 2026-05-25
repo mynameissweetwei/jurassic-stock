@@ -1,0 +1,39 @@
+/* src/app/globals.css */
+body { font-family: sans-serif; background-color: #000; margin: 0; padding: 0; overflow: hidden; }
+
+/* 頂部儀表板 */
+.top-dashboard {
+  position: fixed; top: 0; left: 0; width: 100%; height: 55px; 
+  background: rgba(255, 255, 255, 255); 
+  display: flex; flex-direction: column; justify-content: center; 
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1); z-index: 100; padding: 2px 10px; box-sizing: border-box;
+}
+.dash-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; font-size: 12px; font-weight: bold; }
+.dash-main-value { font-size: 12px; font-weight: 900; }
+.dash-label { color: #333; }
+.red { color: #d32f2f; }
+.green { color: #388e3c; }
+
+/* 恐龍背景區塊 */
+#world {
+  position: absolute; top: 55px; bottom: 50px; left: 0; right: 0;
+  overflow-x: auto; overflow-y: hidden;
+}
+#pen { 
+  width: 250vw; height: 100%; 
+  background-image: url('https://i.postimg.cc/d1NV8Z0r/bei-jing1.jpg'); 
+  background-size: auto 100%; background-repeat: repeat-x; 
+  position: relative; overflow: hidden;
+}
+
+/* 底部導覽列 */
+.bottom-nav { 
+  position: fixed; bottom: 0; left: 0; width: 100%; height: 50px; 
+  background: rgba(255, 255, 255, 0.95); display: flex; justify-content: space-around; 
+  align-items: center; box-shadow: 0 -2px 10px rgba(0,0,0,0.2); z-index: 100; 
+}
+.nav-btn { flex: 1; margin: 0 4px; padding: 6px 0; border: none; border-radius: 6px; font-size: 12px; font-weight: bold; color: white; cursor: pointer; }
+.btn-buy { background: #4CAF50; }
+.btn-feed { background: #8BC34A; } 
+.btn-sell { background: #FF9800; }
+.btn-history { background: #607D8B; }
